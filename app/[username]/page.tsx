@@ -30,11 +30,11 @@ async function ProfileContent({ params }: { params: Promise<{ username: string }
 
   const supabase = createClient(supabaseUrl, supabaseKey);
 
-  const { data: profile } = await supabase
-    .from("profiles")
-    .select("id, username, full_name, bio")
-    .eq("username", cleanUser)
-    .maybeSingle();
+const { data: profile } = await supabase
+  .from("profiles")
+  .select("id, username, display_name, bio")
+  .eq("username", cleanUser)
+  .maybeSingle();
 
   if (!profile) {
     notFound();
