@@ -48,7 +48,7 @@ const { data: profile } = await supabase
   return (
     <div style={{ maxWidth: "28rem", margin: "0 auto", background: "#fff", border: "1px solid #e5e7eb", borderRadius: "1.25rem", padding: "2rem", textAlign: "center" }}>
       <h1 style={{ fontSize: "1.5rem", fontWeight: 700 }}>
-        {profile.full_name || `@${profile.username}`}
+        {profile.display_name || `@${profile.username}`}
       </h1>
       <p style={{ color: "#6b7280", fontSize: "0.9rem", marginTop: "0.25rem" }}>
         linkhubbb.vercel.app/{profile.username}
