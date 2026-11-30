@@ -2,6 +2,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { createClient } from "@supabase/supabase-js";
 
+export const instant = false;
+
 type Props = {
   params: Promise<{ username: string }>;
 };
